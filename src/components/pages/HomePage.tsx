@@ -138,8 +138,8 @@ export const HomePage: React.FC = () => {
               className="group relative aspect-[3/4] bg-stone-900 rounded-2xl overflow-hidden shadow-md cursor-pointer border border-stone-200"
             >
               <img
-                src={cat.image}
-                alt={cat.name}
+                src={cat.image || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'}
+                alt={cat.name || ''}
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-80 group-hover:opacity-60"
               />

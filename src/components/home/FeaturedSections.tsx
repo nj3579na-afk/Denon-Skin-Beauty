@@ -95,7 +95,7 @@ export const FeaturedSections: React.FC<FeaturedSectionsProps> = ({ onQuickView 
               className="group cursor-pointer bg-white border border-[#EBE6DF] rounded-xl p-3 text-center hover:border-[#C5A059] transition-all hover:shadow-lg"
             >
               <div className="aspect-square rounded-lg overflow-hidden mb-3 bg-[#F5F5F0]">
-                <img src={cat.image} alt={cat.name} referrerPolicy="no-referrer" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <img src={cat.image || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt={cat.name || ''} referrerPolicy="no-referrer" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
               </div>
               <h3 className="text-xs font-bold text-[#121212] group-hover:text-[#C5A059] transition-colors truncate">{cat.name}</h3>
               <p className="text-[10px] text-stone-500 mt-0.5">{cat.count}</p>
@@ -167,7 +167,7 @@ export const FeaturedSections: React.FC<FeaturedSectionsProps> = ({ onQuickView 
             {saleProducts.map(p => (
               <div key={p.id} className="bg-white text-[#121212] p-4 rounded-xl border border-[#EBE6DF] space-y-2 flex flex-col justify-between">
                 <div className="aspect-square bg-[#F5F5F0] rounded-lg overflow-hidden">
-                  <img src={p.images[0]} alt={p.name} referrerPolicy="no-referrer" className="w-full h-full object-cover" />
+                  <img src={p.images?.[0] || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt={p.name || ''} referrerPolicy="no-referrer" className="w-full h-full object-cover" />
                 </div>
                 <div>
                   <span className="text-[9px] bg-rose-700 text-white font-bold px-1.5 py-0.5 rounded">SAVE ${p.retailPrice - (p.salePrice || 0)}</span>
@@ -224,7 +224,7 @@ export const FeaturedSections: React.FC<FeaturedSectionsProps> = ({ onQuickView 
             {beforeAfterResults.map((res, idx) => (
               <div key={idx} className="bg-white border border-[#EBE6DF] rounded-2xl p-6 shadow-sm flex flex-col sm:flex-row gap-6 items-center">
                 <div className="w-full sm:w-48 aspect-square rounded-xl overflow-hidden shrink-0 border border-stone-200">
-                  <img src={res.image} alt={res.title} referrerPolicy="no-referrer" className="w-full h-full object-cover" />
+                  <img src={res.image || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt={res.title || ''} referrerPolicy="no-referrer" className="w-full h-full object-cover" />
                 </div>
                 <div className="space-y-3 flex-1">
                   <span className="bg-[#C5A059]/15 text-[#C5A059] text-[10px] uppercase tracking-widest font-bold px-2.5 py-1 rounded-full">
@@ -288,7 +288,7 @@ export const FeaturedSections: React.FC<FeaturedSectionsProps> = ({ onQuickView 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
           {instagramGallery.map((item, idx) => (
             <div key={idx} className="group relative aspect-square rounded-xl overflow-hidden bg-black/10 border border-[#EBE6DF]">
-              <img src={item.image} alt="DENON Instagram" referrerPolicy="no-referrer" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+              <img src={item.image || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt="DENON Instagram" referrerPolicy="no-referrer" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
               <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-xs font-bold tracking-wider">
                 {item.tag}
               </div>

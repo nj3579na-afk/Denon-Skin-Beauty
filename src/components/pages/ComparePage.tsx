@@ -41,7 +41,7 @@ export const ComparePage: React.FC = () => {
                       >
                         <X className="w-4 h-4" />
                       </button>
-                      <img src={p.images[0]} alt="" className="w-28 h-28 mx-auto rounded-xl object-cover mb-2 border" />
+                      <img src={p.images?.[0] || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt="" className="w-28 h-28 mx-auto rounded-xl object-cover mb-2 border" />
                       <h4 className="font-serif-luxury font-bold text-stone-900 text-sm">{p.name}</h4>
                       <span className="font-bold text-[#D4AF37] text-sm block mt-1">${p.salePrice || p.retailPrice}</span>
                       <button

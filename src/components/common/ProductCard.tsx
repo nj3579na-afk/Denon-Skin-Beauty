@@ -50,8 +50,8 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
       {/* Top Image Container */}
       <div className="relative aspect-[4/5] bg-[#FDFBF7] overflow-hidden">
         <img
-          src={product.images[currentImgIdx] || product.images[0]}
-          alt={product.name}
+          src={product.images?.[currentImgIdx] || product.images?.[0] || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'}
+          alt={product.name || 'Product'}
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
         />

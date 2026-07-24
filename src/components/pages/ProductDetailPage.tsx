@@ -120,8 +120,8 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ productId,
               onClick={() => setIsZoomed(!isZoomed)}
             >
               <img
-                src={product.images[selectedImgIdx] || product.images[0]}
-                alt={product.name}
+                src={product.images[selectedImgIdx] || product.images[0] || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'}
+                alt={product.name || 'Product'}
                 referrerPolicy="no-referrer"
                 className={`w-full h-full object-cover transition-transform duration-500 ${isZoomed ? 'scale-150' : 'group-hover:scale-105'}`}
               />
@@ -152,7 +152,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ productId,
                     selectedImgIdx === idx ? 'border-[#C5A059] scale-105' : 'border-[#EBE6DF] opacity-70'
                   }`}
                 >
-                  <img src={img} alt="" referrerPolicy="no-referrer" className="w-full h-full object-cover" />
+                  <img src={img || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt="" referrerPolicy="no-referrer" className="w-full h-full object-cover" />
                 </button>
               ))}
 
@@ -301,7 +301,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ productId,
 
           <div className="flex flex-col sm:flex-row items-center gap-6 bg-white p-5 rounded-xl border border-stone-200">
             <div className="flex items-center gap-3">
-              <img src={product.images[0]} alt="" className="w-16 h-16 rounded-lg object-cover bg-stone-100" />
+              <img src={product.images?.[0] || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt="" className="w-16 h-16 rounded-lg object-cover bg-stone-100" />
               <div>
                 <h4 className="text-xs font-bold text-[#121212]">{product.name}</h4>
                 <span className="text-xs font-serif font-bold text-[#C5A059]">${product.retailPrice}.00</span>
@@ -311,7 +311,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ productId,
             <Plus className="w-5 h-5 text-[#C5A059]" />
 
             <div className="flex items-center gap-3">
-              <img src={fbtProduct.images[0]} alt="" className="w-16 h-16 rounded-lg object-cover bg-stone-100" />
+              <img src={fbtProduct.images?.[0] || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt="" className="w-16 h-16 rounded-lg object-cover bg-stone-100" />
               <div>
                 <h4 className="text-xs font-bold text-[#121212]">{fbtProduct.name}</h4>
                 <span className="text-xs font-serif font-bold text-[#C5A059]">${fbtProduct.retailPrice}.00</span>
@@ -451,8 +451,8 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ productId,
 
                       {rev.images && rev.images.length > 0 && (
                         <div className="flex gap-2 pt-2">
-                          {rev.images.map((img, i) => (
-                            <img key={i} src={img} alt="" className="w-16 h-16 rounded-lg object-cover border border-stone-300" />
+                          {rev.images.filter(Boolean).map((img, i) => (
+                            <img key={i} src={img || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt="" className="w-16 h-16 rounded-lg object-cover border border-stone-300" />
                           ))}
                         </div>
                       )}

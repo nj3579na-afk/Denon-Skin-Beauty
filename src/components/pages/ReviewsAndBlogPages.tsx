@@ -165,7 +165,7 @@ export const BlogPage: React.FC = () => {
             <div key={art.id} className="bg-white border border-[#EBE6DF] rounded-2xl overflow-hidden shadow-xs space-y-4 p-5 flex flex-col justify-between">
               <div className="space-y-3">
                 <div className="aspect-video rounded-xl overflow-hidden bg-stone-100">
-                  <img src={art.image} alt="" className="w-full h-full object-cover" />
+                  <img src={art.image || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt="" className="w-full h-full object-cover" />
                 </div>
                 <div className="flex justify-between items-center text-[10px] uppercase font-bold text-[#C5A059]">
                   <span>{art.category}</span>

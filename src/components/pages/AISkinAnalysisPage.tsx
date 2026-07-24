@@ -134,8 +134,8 @@ export const AISkinAnalysisPage: React.FC = () => {
 
             <div className="space-y-4">
               <div className="aspect-square bg-[#FAF9F6] border-2 border-dashed border-stone-300 hover:border-[#D4AF37] rounded-2xl flex flex-col items-center justify-center p-4 relative overflow-hidden transition-colors group">
-                {imagePreview ? (
-                  <img src={imagePreview} alt="Portrait preview" className="w-full h-full object-cover rounded-xl" />
+                {Boolean(imagePreview) ? (
+                  <img src={imagePreview!} alt="Portrait preview" className="w-full h-full object-cover rounded-xl" />
                 ) : (
                   <div className="text-center space-y-2">
                     <Camera className="w-10 h-10 mx-auto text-[#D4AF37] group-hover:scale-110 transition-transform" />

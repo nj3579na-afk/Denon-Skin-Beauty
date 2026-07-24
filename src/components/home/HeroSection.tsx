@@ -79,8 +79,8 @@ export const HeroSection: React.FC = () => {
               >
                 <div className="w-full h-28 bg-[#F5F5F0] rounded-lg flex items-center justify-center mb-3 overflow-hidden relative">
                   <img
-                    src={prod.images[0]}
-                    alt={prod.name}
+                    src={prod.images?.[0] || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'}
+                    alt={prod.name || 'Product'}
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />

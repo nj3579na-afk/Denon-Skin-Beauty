@@ -294,7 +294,7 @@ export const AdminDashboardPage: React.FC = () => {
                   {products.map(p => (
                     <tr key={p.id} className="hover:bg-stone-900/50 transition-colors">
                       <td className="p-3 flex items-center gap-3">
-                        <img src={p.images[0]} alt="" className="w-10 h-10 rounded-lg object-cover border border-stone-700 shrink-0" />
+                        <img src={p.images?.[0] || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt="" className="w-10 h-10 rounded-lg object-cover border border-stone-700 shrink-0" />
                         <div>
                           <h5 className="font-bold text-white">{p.name}</h5>
                           <span className="text-[10px] text-[#C5A059]">{p.category}</span>

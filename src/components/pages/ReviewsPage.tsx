@@ -68,8 +68,8 @@ export const ReviewsPage: React.FC = () => {
 
               {r.photoUrls && r.photoUrls.length > 0 && (
                 <div className="flex gap-2">
-                  {r.photoUrls.map((img, i) => (
-                    <img key={i} src={img} alt="" className="w-16 h-16 rounded-xl object-cover border" />
+                  {r.photoUrls.filter(Boolean).map((img, i) => (
+                    <img key={i} src={img || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt="" className="w-16 h-16 rounded-xl object-cover border" />
                   ))}
                 </div>
               )}

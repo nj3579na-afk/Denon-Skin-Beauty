@@ -42,7 +42,7 @@ export const BeforeAfterSection: React.FC = () => {
           <div className="lg:col-span-7 relative aspect-[4/3] rounded-2xl overflow-hidden select-none border border-stone-200">
             {/* After Image */}
             <img
-              src={caseStudy.afterImg}
+              src={caseStudy.afterImg || 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=800'}
               alt="After DENON Skincare"
               referrerPolicy="no-referrer"
               className="absolute inset-0 w-full h-full object-cover"
@@ -57,7 +57,7 @@ export const BeforeAfterSection: React.FC = () => {
               style={{ width: `${sliderPos}%` }}
             >
               <img
-                src={caseStudy.beforeImg}
+                src={caseStudy.beforeImg || 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=800'}
                 alt="Before DENON Skincare"
                 referrerPolicy="no-referrer"
                 className="absolute inset-0 w-full h-full object-cover max-w-none"

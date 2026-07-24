@@ -37,8 +37,8 @@ export const QuickViewModal: React.FC<QuickViewModalProps> = ({ product, onClose
           <div className="space-y-4">
             <div className="aspect-square bg-white rounded-xl overflow-hidden border border-stone-200 relative">
               <img
-                src={product.images[selectedImg] || product.images[0]}
-                alt={product.name}
+                src={product.images[selectedImg] || product.images[0] || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'}
+                alt={product.name || 'Product'}
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"
               />
@@ -54,7 +54,7 @@ export const QuickViewModal: React.FC<QuickViewModalProps> = ({ product, onClose
                       selectedImg === idx ? 'border-[#D4AF37]' : 'border-stone-200 opacity-70'
                     }`}
                   >
-                    <img src={img} alt="" referrerPolicy="no-referrer" className="w-full h-full object-cover" />
+                    <img src={img || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt="" referrerPolicy="no-referrer" className="w-full h-full object-cover" />
                   </button>
                 ))}
               </div>

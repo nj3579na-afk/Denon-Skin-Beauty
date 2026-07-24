@@ -67,7 +67,7 @@ export const ComparePage: React.FC = () => {
                   {comparedProducts.map(p => (
                     <th key={p.id} className="p-3 min-w-[220px]">
                       <div className="space-y-2">
-                        <img src={p.images[0]} alt="" className="w-20 h-20 rounded-xl object-cover bg-stone-100" />
+                        <img src={p.images?.[0] || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt="" className="w-20 h-20 rounded-xl object-cover bg-stone-100" />
                         <h4 className="font-bold text-[#121212]">{p.name}</h4>
                         <span className="font-serif font-bold text-sm text-[#C5A059]">${p.retailPrice}.00</span>
                       </div>

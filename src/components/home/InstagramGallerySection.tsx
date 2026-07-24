@@ -50,7 +50,7 @@ export const InstagramGallerySection: React.FC = () => {
           </div>
 
           <a
-            href={siteSettings.socialLinks.instagram}
+            href={siteSettings.socialLinks?.instagram || '#'}
             target="_blank"
             rel="noreferrer"
             className="bg-stone-900 text-[#E5C158] hover:bg-black font-semibold text-xs px-5 py-2.5 rounded-full flex items-center gap-2 transition-colors"
@@ -64,14 +64,14 @@ export const InstagramGallerySection: React.FC = () => {
           {posts.map((post) => (
             <a
               key={post.id}
-              href={siteSettings.socialLinks.instagram}
+              href={siteSettings.socialLinks?.instagram || '#'}
               target="_blank"
               rel="noreferrer"
               className="group relative aspect-square bg-stone-200 rounded-2xl overflow-hidden shadow-sm"
             >
               <img
-                src={post.image}
-                alt={post.caption}
+                src={post.image || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'}
+                alt={post.caption || ''}
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />

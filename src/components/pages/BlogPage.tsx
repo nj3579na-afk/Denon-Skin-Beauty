@@ -50,7 +50,7 @@ export const BlogPage: React.FC = () => {
             <div key={art.id} className="bg-white rounded-3xl border border-stone-200/80 shadow-sm overflow-hidden flex flex-col justify-between group">
               <div className="space-y-4">
                 <div className="aspect-[16/10] overflow-hidden bg-stone-100">
-                  <img src={art.image} alt={art.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                  <img src={art.image || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt={art.title || ''} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                 </div>
                 <div className="p-6 space-y-3">
                   <div className="flex items-center justify-between text-[10px] text-stone-400 font-bold uppercase">

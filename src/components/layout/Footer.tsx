@@ -88,13 +88,13 @@ export const Footer: React.FC = () => {
             </p>
 
             <div className="pt-2 flex items-center gap-3">
-              <a href={siteSettings.socialLinks.instagram} target="_blank" rel="noreferrer" className="w-8 h-8 rounded-full bg-stone-900 border border-stone-800 flex items-center justify-center text-stone-400 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-all">
+              <a href={siteSettings.socialLinks?.instagram || '#'} target="_blank" rel="noreferrer" className="w-8 h-8 rounded-full bg-stone-900 border border-stone-800 flex items-center justify-center text-stone-400 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-all">
                 <Instagram className="w-4 h-4" />
               </a>
-              <a href={siteSettings.socialLinks.facebook} target="_blank" rel="noreferrer" className="w-8 h-8 rounded-full bg-stone-900 border border-stone-800 flex items-center justify-center text-stone-400 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-all">
+              <a href={siteSettings.socialLinks?.facebook || '#'} target="_blank" rel="noreferrer" className="w-8 h-8 rounded-full bg-stone-900 border border-stone-800 flex items-center justify-center text-stone-400 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-all">
                 <Facebook className="w-4 h-4" />
               </a>
-              <a href={siteSettings.socialLinks.youtube} target="_blank" rel="noreferrer" className="w-8 h-8 rounded-full bg-stone-900 border border-stone-800 flex items-center justify-center text-stone-400 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-all">
+              <a href={siteSettings.socialLinks?.youtube || '#'} target="_blank" rel="noreferrer" className="w-8 h-8 rounded-full bg-stone-900 border border-stone-800 flex items-center justify-center text-stone-400 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-all">
                 <Youtube className="w-4 h-4" />
               </a>
             </div>

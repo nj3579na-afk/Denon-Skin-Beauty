@@ -229,7 +229,7 @@ export const CheckoutPage: React.FC = () => {
               {cart.map(item => (
                 <div key={item.product.id} className="flex items-center justify-between text-xs">
                   <div className="flex items-center gap-2">
-                    <img src={item.product.images[0]} alt="" className="w-10 h-10 rounded-lg object-cover border" />
+                    <img src={item.product.images?.[0] || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'} alt="" className="w-10 h-10 rounded-lg object-cover border" />
                     <div>
                       <h5 className="font-bold text-stone-900">{item.product.name}</h5>
                       <span className="text-stone-400">Qty: {item.quantity}</span>

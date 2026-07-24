@@ -66,8 +66,8 @@ export const CartPage: React.FC = () => {
                 <div key={item.product.id} className="flex flex-col sm:flex-row items-center justify-between gap-4 p-4 rounded-2xl bg-[#FAF9F6] border border-stone-200">
                   <div className="flex items-center gap-4 w-full sm:w-auto">
                     <img
-                      src={item.product.images[0]}
-                      alt={item.product.name}
+                      src={item.product.images?.[0] || 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800'}
+                      alt={item.product.name || 'Product'}
                       referrerPolicy="no-referrer"
                       className="w-20 h-20 rounded-xl object-cover border border-stone-200"
                     />
