@@ -1,0 +1,6 @@
+{
+  "name": "DENON SKIN BEAUTY",
+  "description": "Official DENON SKIN BEAUTY luxury AI-powered skincare e-commerce platform with skin analysis, AI consultant, customizable admin dashboard, and WhatsApp ordering.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
